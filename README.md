@@ -97,6 +97,7 @@ SOC 2 (System and Organization Controls 2) is a framework developed by the AICPA
 Compliance automation platforms streamline evidence collection, control monitoring, and audit management. Here is a comparison of the major options:
 
 - [Anecdotes](https://www.anecdotes.ai/) - AI-driven compliance platform that automates evidence collection across business processes. Good for complex enterprises with multiple compliance requirements.
+- [Attestlane](https://attestlane.to) - SOC 2 readiness tool for 1-50 person B2B software teams that pairs a free assessment with AI-drafted policies for the team to review, a 39-item evidence checklist, and an auditor-ready package.
 - [AuditBoard](https://www.auditboard.com/) - Enterprise-grade GRC platform for internal audit, risk, and compliance teams. Suited for large organizations with mature compliance programs. Offers SOC 2 and SOX compliance modules.
 - [Drata](https://drata.com/) - Strong automation with a clean UI and good customer support. Offers 150+ integrations and custom control mapping. Competitive pricing. Particularly strong for companies pursuing multiple frameworks simultaneously (SOC 2 + ISO 27001 + HIPAA).
 - [Hyperproof](https://hyperproof.io/) - Operations-focused compliance platform with strong workflow automation, task management, and audit trail capabilities. Good for compliance teams managing multiple frameworks.
@@ -131,6 +132,7 @@ Compliance automation platforms streamline evidence collection, control monitori
 - [Datadog Compliance Monitoring](https://www.datadoghq.com/product/compliance-monitoring/) - Continuous compliance posture tracking with out-of-box rules for SOC 2 and CIS benchmarks.
 - [Devo](https://www.devo.com/) - Cloud-native logging and security analytics platform for centralized evidence collection and retention.
 - [Elasticsearch + Kibana](https://www.elastic.co/kibana) - Log aggregation and visualization for building SOC 2 audit evidence dashboards.
+- [First Access Review Kit](https://github.com/nadafameer0501/first-access-review-kit) - Free editable access-review workbook, fictional completed example, and evidence checklist for documenting account populations, access decisions, remediation, and sign-off.
 - [FleetDM/fleet](https://github.com/fleetdm/fleet) - Open-source device management and osquery fleet manager. Provides continuous endpoint compliance visibility across your organization.
 - [JupiterOne](https://www.jupiterone.com/) - Cyber asset management and governance platform that maps relationships between assets, identities, and compliance controls.
 - [Kolide](https://www.kolide.com/) - Device trust platform that ensures endpoints meet compliance requirements before accessing resources (acquired by 1Password).
