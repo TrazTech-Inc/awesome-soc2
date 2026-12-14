@@ -124,6 +124,7 @@ Compliance automation platforms streamline evidence collection, control monitori
 - [open-policy-agent/opa](https://github.com/open-policy-agent/opa) - General-purpose policy engine for enforcing compliance policies as code across your stack.
 - [ossf/scorecard](https://github.com/ossf/scorecard) - Automated security health checks for open-source dependencies, supporting SOC 2 supply chain security requirements.
 - [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) - AWS/Azure/GCP security assessment tool that maps findings to SOC 2, CIS, PCI DSS, HIPAA, and more. Generates audit-ready reports.
+- [Sectutor/GRCompliance-Core](https://github.com/Sectutor/GRCompliance-Core) - Self-hosted governance, risk and compliance platform that keeps controls, risks, policies, evidence and audit preparation in one place, with SOC 2 (partial), ISO 27001 and NIS2 as starting frameworks.
 - [tenable/terrascan](https://github.com/tenable/terrascan) - Static code analysis for IaC with 500+ policies for security best practices and compliance.
 
 ## Evidence Collection
