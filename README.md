@@ -77,6 +77,7 @@ SOC 2 (System and Organization Controls 2) is a framework developed by the AICPA
 - [Laika SOC 2 Readiness Checklist](https://heylaika.com/soc-2/) - Actionable checklist organized by Trust Services Criteria (rebranded as Thoropass).
 - [Secureframe SOC 2 Timeline Guide](https://secureframe.com/hub/soc-2/how-long-does-it-take-to-get-soc-2) - Realistic timelines for SOC 2 readiness based on company size and complexity.
 - [StrongDM SOC 2 Compliance Checklist](https://www.strongdm.com/blog/soc-2-compliance-checklist) - Checklist focused on access management requirements.
+- [The Clean Opinion Free SOC 2 Readiness Assessment](https://thecleanopinion.com/soc-2-readiness-assessment/) - Free 10-question SOC 2 readiness assessment that shows a score out of 10, a readiness band and a ranked gap list on the page, with no account or email required to see results.
 - [Tugboat Logic SOC 2 Guide](https://tugboatlogic.com/soc-2/) - Practical readiness walkthrough with a focus on evidence mapping (acquired by OneTrust, may redirect).
 - [Vanta SOC 2 Compliance Checklist](https://www.vanta.com/collection/soc-2/soc-2-compliance-checklist) - Step-by-step compliance checklist with automation context.
 
