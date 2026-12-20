@@ -215,6 +215,7 @@ Compliance automation platforms streamline evidence collection, control monitori
 - [Risk Recon (Mastercard)](https://www.riskrecon.com/) - Continuous vendor security monitoring with risk-prioritized assessments.
 - [RMM Vendor Due-Diligence Evidence Register](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html) - Free, ungated CSV for documenting evidence, findings, risk, remediation, exceptions, and renewal review when an MSP or IT team assesses an RMM vendor.
 - [SecurityScorecard](https://securityscorecard.com/) - External security ratings platform that continuously monitors vendor security posture.
+  - [SheetShield](https://getsheetshield.com) - Browser-local Excel (.xlsx) security questionnaire filler (CAIQ, SIG Lite) that patches OOXML cells directly to preserve dropdowns, COUNTIF dashboards, and formatting, backed by an MIT [open-source OOXML patcher](https://github.com/xiangxu115/xlsx-cell-patcher).
 - [SIG Questionnaire (Shared Assessments)](https://sharedassessments.org/sig/) - Standardized Information Gathering questionnaire widely used for third-party risk assessment.
 - [Venminder](https://www.venminder.com/) - Vendor risk management platform with pre-built assessment questionnaires and ongoing monitoring.
 - [Whistic](https://www.whistic.com/) - Security profile sharing and vendor assessment platform for streamlining SOC 2 vendor risk management.
