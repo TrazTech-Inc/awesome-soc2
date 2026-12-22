@@ -73,6 +73,7 @@ SOC 2 (System and Organization Controls 2) is a framework developed by the AICPA
 - [TrazTech SOC 2 Readiness Checklist](https://traztech.ca/soc-2-readiness-checklist) - Free, comprehensive checklist covering all five Trust Services Criteria with actionable steps. Built from real audit experience including a case study that achieved zero exceptions across 76 controls in 75 days.
 - [AICPA SOC 2 Readiness Assessment Guide](https://us.aicpa.org/interestareas/frc/assuranceadvisoryservices/sorhome) - Official guidance on scoping and preparing for a SOC 2 engagement.
 - [A-LIGN SOC 2 Readiness Guide](https://a-lign.com/articles/soc-2-readiness-assessment) - From one of the largest specialized SOC 2 audit firms in the US, covering readiness assessment methodology.
+- [CheckFlow SOC 2 Readiness Checklist](https://checkflow.io/templates/compliance/soc-2-readiness-checklist) - Free 40-task checklist from scoping and gap assessment to the day the observation window opens, mapped to the Trust Services Criteria.
 - [Drata SOC 2 Readiness Guide](https://drata.com/blog/soc-2-readiness-assessment) - Guide covering gap analysis, remediation, and audit preparation.
 - [Laika SOC 2 Readiness Checklist](https://heylaika.com/soc-2/) - Actionable checklist organized by Trust Services Criteria (rebranded as Thoropass).
 - [Secureframe SOC 2 Timeline Guide](https://secureframe.com/hub/soc-2/how-long-does-it-take-to-get-soc-2) - Realistic timelines for SOC 2 readiness based on company size and complexity.
