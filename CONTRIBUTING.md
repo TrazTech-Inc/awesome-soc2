@@ -1,6 +1,6 @@
 # Contributing to Awesome SOC 2
 
-Thank you for your interest in contributing to this list! Your help makes this resource better for everyone navigating SOC 2 compliance.
+Thank you for your interest in contributing to this list! Your help makes this resource better for everyone working through SOC 2 compliance.
 
 ## Guidelines
 
@@ -8,7 +8,7 @@ Thank you for your interest in contributing to this list! Your help makes this r
 
 - Tools, frameworks, guides, and resources directly relevant to SOC 2 compliance
 - Resources that are actively maintained and publicly accessible
-- Commercial products that are well-established and widely used in the SOC 2 ecosystem
+- Commercial products that are well-established and widely used for SOC 2 compliance
 - Open-source tools that help with SOC 2 evidence collection, control implementation, or audit preparation
 - Educational content (books, courses, podcasts) that provide genuine value to SOC 2 practitioners
 

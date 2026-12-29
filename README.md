@@ -64,13 +64,13 @@ SOC 2 (System and Organization Controls 2) is a framework developed by the AICPA
 - [ISO/IEC 27001:2022](https://www.iso.org/standard/82875.html) - International standard for information security management systems (ISMS). Many controls overlap with SOC 2.
 - [ISO/IEC 27002:2022](https://www.iso.org/standard/75652.html) - Supplementary guidance for implementing ISO 27001 controls, useful as a SOC 2 control reference.
 - [NIST Cybersecurity Framework (CSF) 2.0](https://www.nist.gov/cyberframework) - Widely adopted risk management framework that maps well to SOC 2 criteria.
-- [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final) - Comprehensive catalog of security and privacy controls used by federal agencies, useful for mapping SOC 2 controls.
+- [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final) - Full catalog of security and privacy controls used by federal agencies, useful for mapping SOC 2 controls.
 
 ## Readiness Guides & Checklists
 
 - [Operating a SOC 2 Type II Observation Window](https://traztech.ca/blog/operating-a-soc-2-type-ii-observation-window) - Practical guide to managing the 3-12 month observation period required for a Type II report, including common pitfalls and evidence collection cadences.
 - [TrazTech Cloud Security Posture Check](https://traztech.ca/tools/cloud-security-posture-check) - Free tool to evaluate your cloud environment's security posture against SOC 2-relevant benchmarks for AWS, GCP, and Azure.
-- [TrazTech SOC 2 Readiness Checklist](https://traztech.ca/soc-2-readiness-checklist) - Free, comprehensive checklist covering all five Trust Services Criteria with actionable steps. Built from real audit experience including a case study that achieved zero exceptions across 76 controls in 75 days.
+- [TrazTech SOC 2 Readiness Checklist](https://traztech.ca/soc-2-readiness-checklist) - Free checklist covering all five Trust Services Criteria with actionable steps. Built from real audit experience including a case study that achieved zero exceptions across 76 controls in 75 days.
 - [AICPA SOC 2 Readiness Assessment Guide](https://us.aicpa.org/interestareas/frc/assuranceadvisoryservices/sorhome) - Official guidance on scoping and preparing for a SOC 2 engagement.
 - [A-LIGN SOC 2 Readiness Guide](https://a-lign.com/articles/soc-2-readiness-assessment) - From one of the largest specialized SOC 2 audit firms in the US, covering readiness assessment methodology.
 - [Drata SOC 2 Readiness Guide](https://drata.com/blog/soc-2-readiness-assessment) - Guide covering gap analysis, remediation, and audit preparation.
@@ -82,7 +82,7 @@ SOC 2 (System and Organization Controls 2) is a framework developed by the AICPA
 
 ## Policy Templates
 
-- [Aptible Comply Policy Library](https://www.aptible.com/comply) - Comprehensive policy library designed for SOC 2, HIPAA, and ISO 27001.
+- [Aptible Comply Policy Library](https://www.aptible.com/comply) - Policy library covering SOC 2, HIPAA, and ISO 27001.
 - [Blissfully SaaS Management Policies](https://www.blissfully.com/guides/saas-management-policies/) - Policies focused on SaaS governance relevant to SOC 2 vendor management criteria (acquired by Vendr, may redirect).
 - [JupiterOne/security-policy-templates](https://github.com/JupiterOne/security-policy-templates) - Open-source security policies and procedures covering SOC 2-relevant domains like access control, incident response, and change management.
 - [Osano Privacy Policy Templates](https://www.osano.com/articles/privacy-policy-template) - Privacy-focused templates relevant to the Privacy Trust Services Criteria.
@@ -94,7 +94,7 @@ SOC 2 (System and Organization Controls 2) is a framework developed by the AICPA
 
 ## Automation Platforms
 
-Compliance automation platforms streamline evidence collection, control monitoring, and audit management. Here is a comparison of the major options:
+Compliance automation platforms handle evidence collection, control monitoring, and audit management. Here is a comparison of the major options:
 
 - [Anecdotes](https://www.anecdotes.ai/) - AI-driven compliance platform that automates evidence collection across business processes. Good for complex enterprises with multiple compliance requirements.
 - [Attestlane](https://attestlane.to) - SOC 2 readiness tool for 1-50 person B2B software teams that pairs a free assessment with AI-drafted policies for the team to review, a 39-item evidence checklist, and an auditor-ready package.
@@ -102,18 +102,18 @@ Compliance automation platforms streamline evidence collection, control monitori
 - [Drata](https://drata.com/) - Strong automation with a clean UI and good customer support. Offers 150+ integrations and custom control mapping. Competitive pricing. Particularly strong for companies pursuing multiple frameworks simultaneously (SOC 2 + ISO 27001 + HIPAA).
 - [Hyperproof](https://hyperproof.io/) - Operations-focused compliance platform with strong workflow automation, task management, and audit trail capabilities. Good for compliance teams managing multiple frameworks.
 - [Lacework](https://www.lacework.com/) - Cloud-native security platform with compliance modules (acquired by Fortinet, rebranded as FortiCNAPP). Best for organizations wanting combined CSPM and compliance monitoring from a single tool. Deep AWS, GCP, and Azure integration.
-- [Scytale](https://scytale.ai/) - Focuses on fast time-to-compliance with a streamlined workflow. Good for companies wanting a simpler, more guided experience. Strong SOC 2 focus with expanding framework support.
+- [Scytale](https://scytale.ai/) - Focuses on fast time-to-compliance with a guided workflow. Good for companies wanting a simpler, more guided experience. Strong SOC 2 focus with expanding framework support.
 - [Secureframe](https://secureframe.com/) - Developer-friendly with strong API access and infrastructure-as-code integrations. Good for engineering-led compliance programs. Solid AWS, GCP, and Azure integrations. Offers AI-assisted remediation guidance.
 - [Sprinto](https://sprinto.com/) - Cost-effective option popular with startups and mid-market companies, especially outside the US. Offers risk-first approach with continuous control monitoring and built-in training modules.
 - [Strike Graph](https://www.strikegraph.com/) - Flexible and cost-effective compliance platform with a risk-based approach. Supports SOC 2, ISO 27001, HIPAA, PCI DSS, and GDPR.
-- [Thoropass (formerly Laika)](https://thoropass.com/) - Combines software platform with in-house audit services for a streamlined end-to-end experience. Good for companies wanting a single vendor for both automation and audit. Can reduce coordination overhead.
-- [Tugboat Logic (now OneTrust)](https://www.onetrust.com/products/compliance-automation/) - Acquired by OneTrust. Good for enterprises already in the OneTrust ecosystem wanting unified GRC and privacy compliance.
-- [Vanta](https://www.vanta.com/) - Market leader with the broadest integration ecosystem (375+ integrations). Excellent for companies already using popular SaaS tools. Strong automated evidence collection and continuous monitoring. Can be expensive for smaller teams; pricing scales with employee count.
+- [Thoropass (formerly Laika)](https://thoropass.com/) - Combines software platform with in-house audit services for end-to-end audit delivery. Good for companies wanting a single vendor for both automation and audit. Can reduce coordination overhead.
+- [Tugboat Logic (now OneTrust)](https://www.onetrust.com/products/compliance-automation/) - Acquired by OneTrust. Good for enterprises already in OneTrust wanting unified GRC and privacy compliance.
+- [Vanta](https://www.vanta.com/) - Market leader with the broadest integration library (375+ integrations). Excellent for companies already using popular SaaS tools. Strong automated evidence collection and continuous monitoring. Can be expensive for smaller teams; pricing scales with employee count.
 
 ## Open-Source Tools
 
 - [aquasecurity/tfsec](https://github.com/aquasecurity/tfsec) - Terraform-specific static analysis focused on security misconfigurations (deprecated - use Trivy). Integrates into CI/CD pipelines.
-- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) - Comprehensive vulnerability scanner for containers, filesystems, IaC, and Git repositories. Essential for SOC 2 vulnerability management evidence.
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) - Vulnerability scanner for containers, filesystems, IaC, and Git repositories. Essential for SOC 2 vulnerability management evidence.
 - [bridgecrewio/checkov](https://github.com/bridgecrewio/checkov) - Static analysis for infrastructure-as-code (Terraform, CloudFormation, Kubernetes). Prevents misconfigurations before deployment.
 - [cloud-custodian/cloud-custodian](https://github.com/cloud-custodian/cloud-custodian) - Rules engine for cloud resource management, policy enforcement, and compliance monitoring across AWS, Azure, and GCP.
 - [ComplianceAsCode/content](https://github.com/ComplianceAsCode/content) - ComplianceAsCode content for automated compliance checking against NIST, CIS, and related benchmarks.
@@ -176,7 +176,7 @@ Compliance automation platforms streamline evidence collection, control monitori
 - [CloudQuery](https://github.com/cloudquery/cloudquery) - Open-source cloud asset inventory powered by SQL. Query your cloud infrastructure for compliance evidence across providers.
 - [Ermetic (now Tenable Cloud Security)](https://www.tenable.com/products/tenable-cloud-security) - Cloud infrastructure entitlement management (CIEM) and CSPM for multi-cloud environments.
 - [Fugue (now Snyk Cloud)](https://snyk.io/product/snyk-cloud/) - Cloud security posture management that continuously evaluates infrastructure against SOC 2 and CIS benchmarks.
-- [Prisma Cloud (Palo Alto)](https://www.paloaltonetworks.com/prisma/cloud) - Comprehensive cloud-native application protection platform (CNAPP) with compliance dashboards for SOC 2 across AWS, Azure, and GCP.
+- [Prisma Cloud (Palo Alto)](https://www.paloaltonetworks.com/prisma/cloud) - Cloud-native application protection platform (CNAPP) with compliance dashboards for SOC 2 across AWS, Azure, and GCP.
 
 ## Monitoring & Logging
 
@@ -225,7 +225,7 @@ Compliance automation platforms streamline evidence collection, control monitori
 - [Metasploit Framework](https://github.com/rapid7/metasploit-framework) - Open-source penetration testing framework for validating infrastructure security controls.
 - [Nmap](https://nmap.org/) - Network discovery and security auditing tool for infrastructure penetration testing.
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Fast and customizable vulnerability scanner with community-maintained templates.
-- [OWASP Testing Guide v4.2](https://owasp.org/www-project-web-security-testing-guide/) - Comprehensive methodology for web application security testing relevant to SOC 2 vulnerability management.
+- [OWASP Testing Guide v4.2](https://owasp.org/www-project-web-security-testing-guide/) - Full methodology for web application security testing relevant to SOC 2 vulnerability management.
 - [OWASP Top 10 (2025)](https://owasp.org/www-project-top-ten/) - The most critical web application security risks. A baseline for SOC 2 application security testing.
 - [OWASP ZAP](https://github.com/zaproxy/zaproxy) - Open-source web application security scanner, now maintained by Checkmarx under the Linux Foundation.
 - [PTES (Penetration Testing Execution Standard)](https://www.pentest-standard.org/) - Methodology standard for consistent and thorough penetration testing engagements.
@@ -242,7 +242,7 @@ Compliance automation platforms streamline evidence collection, control monitori
 - [Incident Response Consortium](https://www.incidentresponse.org/playbooks/) - Free incident response playbook templates for common attack scenarios.
 - [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/publications/detail/sp/800-61/rev-3/final) - Incident Response Recommendations and Considerations for Cybersecurity Risk Management from NIST, updated in 2025 to align with CSF 2.0. The gold standard for incident response planning.
 - [PagerDuty Incident Response Guide](https://response.pagerduty.com/) - Open-source incident response documentation covering processes, roles, and communication templates.
-- [Rootly](https://rootly.com/) - Incident management automation integrated with Slack and Jira for streamlined response and retrospectives.
+- [Rootly](https://rootly.com/) - Incident management automation integrated with Slack and Jira for faster response and retrospectives.
 - [TheHive Project](https://github.com/TheHive-Project/TheHive) - Open-source security incident response platform for SOC teams.
 
 ## Training & Awareness
@@ -263,10 +263,10 @@ Compliance automation platforms streamline evidence collection, control monitori
 
 - *The Phoenix Project* by Gene Kim, Kevin Behr, George Spafford - A novel about IT, DevOps, and organizational change that illustrates why compliance culture matters.
 - *Practical Cloud Security* by Chris Dotson (O'Reilly) - Cloud security fundamentals with direct applicability to SOC 2 cloud controls.
-- *Information Security Policies, Procedures, and Standards* by Douglas J. Landoll - Comprehensive guide to building the policy framework SOC 2 requires.
+- *Information Security Policies, Procedures, and Standards* by Douglas J. Landoll - Practical guide to building the policy framework SOC 2 requires.
 - *Designing Data-Intensive Applications* by Martin Kleppmann (O'Reilly) - Essential reading for understanding data processing integrity and availability architecture relevant to SOC 2.
 - *The Compliance Handbook* by David Sutton - Practical guide to implementing and managing compliance programs.
-- *Security Engineering* by Ross Anderson - Comprehensive reference covering the technical foundations of trust and security relevant to SOC 2 criteria.
+- *Security Engineering* by Ross Anderson - Deep reference covering the technical foundations of trust and security relevant to SOC 2 criteria.
 
 ### Courses
 
