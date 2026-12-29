@@ -324,6 +324,7 @@ Compliance automation platforms streamline evidence collection, control monitori
 
 - [AWS Backup](https://aws.amazon.com/backup/) - Centralized backup service for AWS resources with cross-region and cross-account capabilities.
 - [Azure Backup](https://azure.microsoft.com/en-us/products/backup/) - Cloud-native backup for Azure VMs, SQL databases, and file shares.
+- [BackupCert](https://github.com/zybric/backupcert) - Open-source (MIT), zero-egress CLI that runs isolated local PostgreSQL restore drills with row/SQL assertions, RTO measurement, and offline-verifiable Ed25519 audit evidence for SOC 2 A1.2.
 - [Druva](https://www.druva.com/) - SaaS-based data protection and backup across endpoints, cloud, and SaaS applications.
 - [Google Cloud Backup and DR](https://cloud.google.com/backup-disaster-recovery) - Managed backup and DR service for Google Cloud workloads.
 - [PagerDuty](https://www.pagerduty.com/) - Incident management and on-call scheduling for maintaining availability SLAs.
