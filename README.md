@@ -112,6 +112,7 @@ Compliance automation platforms handle evidence collection, control monitoring, 
 
 ## Open-Source Tools
 
+- [accessledger-cli](https://github.com/gavin1995hitchen-eng/accessledger-cli) - Zero-dependency Python 3.10+ read-only CLI for normalizing GitHub, AWS IAM, Google Workspace, and Slack user access review exports with deterministic manifest.json and SHA256SUMS.txt verification (CC6.1-CC6.3).
 - [aquasecurity/tfsec](https://github.com/aquasecurity/tfsec) - Terraform-specific static analysis focused on security misconfigurations (deprecated - use Trivy). Integrates into CI/CD pipelines.
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy) - Vulnerability scanner for containers, filesystems, IaC, and Git repositories. Essential for SOC 2 vulnerability management evidence.
 - [bridgecrewio/checkov](https://github.com/bridgecrewio/checkov) - Static analysis for infrastructure-as-code (Terraform, CloudFormation, Kubernetes). Prevents misconfigurations before deployment.
